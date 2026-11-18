@@ -11,7 +11,8 @@ const Navbar = () => {
                 <div className="mx-15 flex gap-10">
                 <Link to="/">Array</Link>
                 <Link to="/object">Object</Link>
-                <Link to="arrofobj">Array of Object</Link>
+                <Link to="/arrofobj">Arr of Obj</Link>
+                <Link to="/task">Task</Link>
             </div>
             </div>
         </>

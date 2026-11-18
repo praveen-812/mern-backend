@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day11</title>
+</head>
+<body>
+    <h2>fibonaaci series</h2>
+    <script>
+
+    //     let a=0
+    //     let b=1
+    //     for (let i=1 ;i<=10;i++){
+    //         console.log(a)
+    //         let c= a+b
+    //         a=b
+    //         b=c
+    //     }
+
+    //    important topic amstrong //
+       
+    let num=153
+    let numCount=num;
+    let numArmstrong=num
+    let noCount=0
+    let cal=0
+
+    while(numCount>0){
+        numCount=Math.floor(numCount/10)
+        noCount +=1
+    }
+    while(numArmstrong>0){
+        let rem=numArmstrong%10
+        cal=cal+rem**noCount
+          numArmstrong=Math.floor(numArmstrong/10)
+    }
+     if(cal=num){
+        console.log(num+"is Armstrong number")
+     }else{
+        console.log(num+"is not a Armstrong number")
+     }
+    </script>
+    
+</body>
+</html>

@@ -1,4 +1,6 @@
-const Arrayofobject =()=>{
+const Task3=()=>{
+     
+
 
     return(
 
@@ -7,5 +9,6 @@ const Arrayofobject =()=>{
 
         </div>
         </>
-)};
-export default Arrayofobject
+    )
+};
+export default Task3
