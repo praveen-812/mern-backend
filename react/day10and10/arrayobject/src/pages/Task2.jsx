@@ -10,7 +10,11 @@ const Task2=()=>{
   { id: 5, name: "Headphone", price: 2000 }
 ]
 const [arr,setArr]=useState(data)
-
+const [total,setTotal]=useState(0)
+    const hanldeClick=()=>{
+        const total = arr.reduce((sum, e) => sum + e.price, 0);
+        setTotal(total)
+    }
     return(
 
         <>
@@ -24,7 +28,10 @@ const [arr,setArr]=useState(data)
                          <p>{e.price}</p>   
                     </div>
                 ))
+
             }
+            <button onClick={hanldeClick}>reduce</button>
+            {total}
            </div>
 
         </div>
