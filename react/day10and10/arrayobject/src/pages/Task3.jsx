@@ -17,7 +17,6 @@ const [arr,setArr]=useState(data)
     }
       
 const handleUpdate=()=>{
-
       const copy= arr.map((e,i)=>{
         if(e.name=="Bala"){
             
@@ -27,7 +26,7 @@ const handleUpdate=()=>{
         
      })
 
-          setArr(copy)
+          setArr(copy) 
 }
 const handleDelete=()=>{
 

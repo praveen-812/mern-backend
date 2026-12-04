@@ -38,7 +38,7 @@ const location=useLocation()
                   
                    {
                     location.state.map((e,i)=>(
-                        <p key={i}>            {e}       </p>
+                        <p key={i}>{e}</p>
                     ))
                    }
 
