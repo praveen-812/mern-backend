@@ -1,3 +1,4 @@
+
 import AppRoutes from "./routes/AppRoutes";
 
 const App =( )=> {
@@ -5,7 +6,7 @@ const App =( )=> {
 
      <> 
      <div>
-
+      
       <AppRoutes/> 
      </div>
       </> 

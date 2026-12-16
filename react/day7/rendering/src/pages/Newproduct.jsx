@@ -17,7 +17,7 @@ const Newproduct=()=>{
             <h2>{product.price*0.9}</h2>
             <p>{product.price}</p>
 
-
+  
 
 
         </div>

@@ -27,7 +27,7 @@ const Navbar = () => {
                     <Link to="/login">{login}</Link>
                     <Link to="/register">{register}</Link>
                     <Link to="/hooks">{hooks}</Link>
-                  
+                    
                 </div>
 
             </div>
