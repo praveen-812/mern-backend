@@ -10,13 +10,10 @@ app.use(cors())
 app.use(express.json())
 
 
-app.get("/api/user", (req, res) => {
-    console.log(req)
-    res.send("all success")
-})
 
 
-app.use("/product", products)
+
+app.use("/api/product", product)
 
 const PORT = process.env.PORT
 app.listen(PORT, () => {
@@ -25,4 +22,4 @@ app.listen(PORT, () => {
 
 
 //http://localhost:5000/api/user
-//http://localhost:5000/api/user/product
+//http://localhost:5000/api/product
